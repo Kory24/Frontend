@@ -21,7 +21,7 @@ if file is not None:
     while attempt < max_retries and not success:
         try:
             response = requests.post(
-                "https://mi-django-api-273836288681.us-central1.run.app/api/full-analysis/",
+                "https://django-analysis-api-latest.onrender.com/api/full-analysis/",
                 files={"file": file}
             )
             response.raise_for_status()  # Lanza error si status != 200
